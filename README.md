@@ -36,8 +36,13 @@ The analysis is based on three primary datasets:
 The final dashboard includes the following metrics to provide a comprehensive view of performance and guide investment decisions:
 
 ✅ Average Resolution Time
-✅ Average Satisfaction Rating  
+
+✅ Average Satisfaction Rating 
+
 ✅ Severity-based visualization
+
 ✅ Performance trends
+
 ✅ Volume of tickets handled
+
 ✅ Performance of agents
